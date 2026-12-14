@@ -3,7 +3,7 @@ import { waLink } from './pages.js';
 import { icons } from './icons.js';
 import { wheelConfig } from '../lib/coupons.js';
 
-const ASSET_V = '125';
+const ASSET_V = '126';
 
 // varianta scurtă pentru telefon, ca bara de sus să încapă pe un rând
 const shortAnnounce = (t) => String(t || '').replace(/\s+la\s+comenzile\s+(de\s+)?peste\s+/i, ' peste ').replace(/\s+pentru\s+comenzi(le)?\s+(de\s+)?peste\s+/i, ' peste ').replace(/\s+la\s+comenzi\s+(de\s+)?peste\s+/i, ' peste ');
@@ -211,7 +211,7 @@ function footer(s) {
       <span class="pm">Visa</span><span class="pm">Mastercard</span><span class="pm">Apple Pay</span><span class="pm">Google Pay</span>` : ''}
       <span class="pm">Ramburs</span>
     </div>
-    <p>© ${year} ${s.company_name || s.store_name}${s.company_cui ? ` · CUI ${s.company_cui}` : ''}${s.company_reg ? ` · ${s.company_reg}` : ''}${s.company_address ? ` · ${s.company_address}` : ''}</p>
+    <p>© ${year} ${s.company_name || s.store_name}${s.company_cui ? ` · CUI ${s.company_cui}` : ''}${s.company_reg ? ` · ${s.company_reg}` : ''}${s.company_address ? ` · ${s.company_address}` : ''}<span class="made-by">Vrei un magazin ca acesta? <a href="https://www.hsmarketing.ro/magazin-online-la-cheie/" target="_blank" rel="noopener">Realizat de Hard Service</a></span></p>
   </div>
 </footer>`;
 }

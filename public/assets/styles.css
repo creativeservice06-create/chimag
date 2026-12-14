@@ -1795,3 +1795,8 @@ button, a, input, select, label, summary, .qty, .qty-pill, .cart-items { touch-a
   .pay-marks { gap: 5px; }
   .pay-marks .pm { padding: 3px 7px; font-size: .7rem; }
 }
+
+/* semnătura agenției în subsol */
+.footer-bottom .made-by { display: block; margin-top: 4px; font-size: .78rem; color: #93a3b8; }
+.footer-bottom .made-by a { color: #c9d6e6; text-decoration: underline; text-underline-offset: 2px; }
+.footer-bottom .made-by a:hover { color: #fff; }
